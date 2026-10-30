@@ -4,11 +4,20 @@ import Link from 'next/link'
 import { useState } from 'react'
 import { CheckCircle2, Clock, Mail, Send } from 'lucide-react'
 import PageHero from '@/components/layout/PageHero'
+import InquirySourceFields from '@/components/contact/InquirySourceFields'
 
 const topics = ['コース内容について', '料金・お支払いについて', '法人・団体での導入', 'AI・データガバナンスについて', '不具合の報告', 'その他']
 
 export default function ContactPage() {
-  const [form, setForm] = useState({ name: '', email: '', topic: topics[0], message: '', agree: false })
+  const [form, setForm] = useState({
+    name: '',
+    email: '',
+    topic: topics[0],
+    message: '',
+    source: '',
+    sourceDetail: '',
+    agree: false,
+  })
   const [error, setError] = useState('')
   const [sending, setSending] = useState(false)
   const [done, setDone] = useState(false)
@@ -102,6 +111,13 @@ export default function ContactPage() {
               <span className="mb-1.5 block text-sm font-bold text-slate-700">お問い合わせ内容 <span className="text-red-500">*</span></span>
               <textarea value={form.message} onChange={(e) => update('message', e.target.value)} rows={6} className="input" placeholder="お問い合わせ内容をご記入ください。" />
             </label>
+
+            <InquirySourceFields
+              source={form.source}
+              detail={form.sourceDetail}
+              onSourceChange={(v) => update('source', v)}
+              onDetailChange={(v) => update('sourceDetail', v)}
+            />
 
             <label className="flex items-start gap-2 text-sm text-slate-600">
               <input type="checkbox" checked={form.agree} onChange={(e) => update('agree', e.target.checked)} className="mt-1" />

@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server'
 import { sendContactMail, inquiryConfirmation } from '@/lib/contactMail'
 import { siteUrl } from '@/lib/site'
+import { formatInquirySource } from '@/lib/inquirySource'
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
@@ -16,6 +17,7 @@ export async function POST(req: Request) {
   const headcount = typeof body?.headcount === 'string' ? body.headcount.trim() : ''
   const timing = typeof body?.timing === 'string' ? body.timing.trim() : ''
   const message = typeof body?.message === 'string' ? body.message.trim() : ''
+  const source = formatInquirySource(body?.source, body?.sourceDetail)
 
   if (!company || !name || !email || !EMAIL_RE.test(email)) {
     return NextResponse.json({ error: '入力内容をご確認ください。' }, { status: 400 })
@@ -34,6 +36,8 @@ export async function POST(req: Request) {
         '対象人数': headcount,
         'ご希望時期': timing,
         'ご相談内容': message,
+        '何でお知りになったか': source.source,
+        '何でお知りになったか（詳細）': source.detail,
       },
       ...inquiryConfirmation(email, name, siteUrl),
     })
