@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Noto_Sans_JP } from 'next/font/google'
 import Script from 'next/script'
+import { Analytics } from '@vercel/analytics/next'
 import { siteUrl } from '@/lib/site'
 import './globals.css'
 
@@ -90,6 +91,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </>
         )}
         {children}
+        {/*
+          Vercel Web Analytics。GA4の閲覧権限が無くても、流入元（chatgpt.com 等のAI経由を含む）と
+          ページ別の閲覧をVercelのダッシュボードで確認するために入れている（2026-10-30）。
+          Cookieを使わず、個人を特定する情報も送らない。Vercel上で有効化されていない環境
+          （ローカル等）では何も送信されない。
+        */}
+        <Analytics />
       </body>
     </html>
   )
