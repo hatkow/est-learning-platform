@@ -16,7 +16,9 @@ import path from 'node:path'
 import matter from 'gray-matter'
 
 const API_URL = 'https://api.openai.com/v1/images/generations'
-const MODEL = process.env.OPENAI_IMAGE_MODEL || 'gpt-image-1'
+// 既定は gpt-image-1.5。2026-10-30 に gpt-image-1 が「存在しない」と返るようになり（一覧には出るが生成は400）、
+// 画像生成が全て失敗した。差し替えたいときは OPENAI_IMAGE_MODEL で上書きできる。
+const MODEL = process.env.OPENAI_IMAGE_MODEL || 'gpt-image-1.5'
 // 既存のアイキャッチは 1280x720。gpt-image-1 の横長は 1536x1024。
 const SIZE = process.env.OPENAI_IMAGE_SIZE || '1536x1024'
 const QUALITY = process.env.OPENAI_IMAGE_QUALITY || 'medium'
