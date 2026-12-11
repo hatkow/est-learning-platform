@@ -112,7 +112,7 @@ function RegisterInner() {
 
   return (
     <div>
-      <Link href="/" className="mb-8 inline-block text-lg font-extrabold text-est-700 lg:hidden">AI・Powerplatformスクール</Link>
+      <Link href="/" className="mb-8 inline-block text-lg font-extrabold text-est-700 lg:hidden">AI・Power Platformスクール</Link>
 
       <div className="mb-6 grid grid-cols-2 gap-1 rounded-lg bg-slate-100 p-1">
         <button

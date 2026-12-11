@@ -19,13 +19,13 @@ const NOTATION_RULES = [
   { correct: 'Power Apps', pattern: /PowerApps|Power apps|powerapps|パワーアップス/g },
   { correct: 'Power Automate', pattern: /PowerAutomate|Power automate|powerautomate/g },
   { correct: 'Power BI', pattern: /PowerBI|Power bi|powerbi/g },
-  // サイト名「AI・Powerplatformスクール」は例外。Microsoft の製品名としては「Power Platform」。
-  { correct: 'Power Platform', pattern: /(?<!AI・)Powerplatform(?!スクール)|PowerPlatform/g },
+  // サイト名も2026-12に「AI・Power Platformスクール」へ表記変更（イースト社の依頼）。例外なく「Power Platform」。
+  { correct: 'Power Platform', pattern: /Powerplatform|PowerPlatform/g },
 ]
 
 // CLAUDE.md：旧名称は全ページから削除済み。記事に混入させない。
 const FORBIDDEN_TERMS = [
-  { term: '市民開発スクール', reason: '旧ブランド名。「AI・Powerplatformスクール」に統一する（CLAUDE.md）' },
+  { term: '市民開発スクール', reason: '旧ブランド名。「AI・Power Platformスクール」に統一する（CLAUDE.md）' },
 ]
 
 // docs/blog-style-guide.md「CTA（重要）」：本文中の法人向け誘導は BusinessBanner と重複する。

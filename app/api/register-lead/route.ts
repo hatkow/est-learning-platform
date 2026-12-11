@@ -41,10 +41,10 @@ export async function POST(req: Request) {
         'メルマガ希望': marketingOptIn ? '希望する' : '希望しない',
       },
       confirmTo: email,
-      confirmSubject: 'AI・Powerplatformスクール ご登録ありがとうございます',
+      confirmSubject: 'AI・Power Platformスクール ご登録ありがとうございます',
       confirmBody:
         `${name} 様\n\n` +
-        'このたびは「AI・Powerplatformスクール」にご登録いただき、誠にありがとうございます。\n' +
+        'このたびは「AI・Power Platformスクール」にご登録いただき、誠にありがとうございます。\n' +
         'すべての無料コースを、パスワード不要ですぐにご視聴いただけます。\n\n' +
         `▼ コース一覧\n${siteUrl}/courses\n\n` +
         'ご登録内容は以下の通りです。\n' +
@@ -53,7 +53,7 @@ export async function POST(req: Request) {
         `メールアドレス：${email}\n\n` +
         '今後、学習コンテンツや研修に関するご案内をお送りする場合がございます。\n\n' +
         '――――――――――――\n' +
-        'AI・Powerplatformスクール\n' +
+        'AI・Power Platformスクール\n' +
         'イースト株式会社',
     }),
   ])

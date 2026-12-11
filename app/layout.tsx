@@ -18,15 +18,15 @@ const noto = Noto_Sans_JP({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'AI・Powerplatformスクール | イースト株式会社 DX推進動画学習',
-    template: '%s | AI・Powerplatformスクール',
+    default: 'AI・Power Platformスクール | イースト株式会社 DX推進動画学習',
+    template: '%s | AI・Power Platformスクール',
   },
   description:
-    'イースト株式会社が運営するAI・Powerplatformスクール。Copilot・AIエージェント・Power Platform（Power Apps / Power Automate / Power BI）の操作を動画で学び、ノーコードでの内製化（市民開発）を支援します。',
+    'イースト株式会社が運営するAI・Power Platformスクール。Copilot・AIエージェント・Power Platform（Power Apps / Power Automate / Power BI）の操作を動画で学び、ノーコードでの内製化（市民開発）を支援します。',
   openGraph: {
     type: 'website',
     locale: 'ja_JP',
-    siteName: 'AI・Powerplatformスクール',
+    siteName: 'AI・Power Platformスクール',
   },
   twitter: {
     card: 'summary_large_image',
@@ -55,7 +55,7 @@ const jsonLd = {
       '@type': 'WebSite',
       '@id': `${siteUrl}/#website`,
       url: siteUrl,
-      name: 'AI・Powerplatformスクール',
+      name: 'AI・Power Platformスクール',
       publisher: { '@id': `${siteUrl}/#organization` },
       potentialAction: {
         '@type': 'SearchAction',

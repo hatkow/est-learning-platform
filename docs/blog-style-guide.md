@@ -4,7 +4,7 @@
 
 ## ブランド表記（CLAUDE.mdより）
 
-- サイト名は「**AI・Powerplatformスクール**」で統一（旧名称「市民開発スクール」は使わない）
+- サイト名は「**AI・Power Platformスクール**」で統一（旧名称「市民開発スクール」は使わない）
 - 「**Power Apps**」「Power Automate」「Power BI」はスペースあり表記に統一
 - 運営会社は「イースト株式会社」
 

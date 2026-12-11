@@ -10,7 +10,7 @@ export default function Footer() {
             <span className="grid h-9 w-9 place-items-center rounded-lg bg-est-600 text-white">
               <GraduationCap size={20} />
             </span>
-            <span className="text-base font-extrabold text-est-700">AI・Powerplatformスクール</span>
+            <span className="text-base font-extrabold text-est-700">AI・Power Platformスクール</span>
           </div>
           <p className="mt-3 text-sm text-slate-600">
             Copilot・Cowork・エージェント・Power Apps・Power Automate・Power BI の利活用や操作を、

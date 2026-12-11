@@ -86,7 +86,7 @@ export default async function BlogPostPage({ params }: { params: { slug: string 
           : { '@type': 'Person', name: post.author },
         publisher: {
           '@type': 'Organization',
-          name: 'イースト株式会社 AI・Powerplatformスクール',
+          name: 'イースト株式会社 AI・Power Platformスクール',
         },
         mainEntityOfPage: { '@type': 'WebPage', '@id': `${siteUrl}/blog/${post.slug}` },
         keywords: post.tags.join(', '),

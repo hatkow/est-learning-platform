@@ -14,7 +14,7 @@ export async function GET() {
   const posts = await getAllPosts()
 
   const lines: string[] = [
-    '# AI・Powerplatformスクール',
+    '# AI・Power Platformスクール',
     '',
     '> イースト株式会社が運営する、Power Platform（Power Apps / Power Automate / Power BI）と生成AI（Copilot等）の活用を学べる動画学習プラットフォーム。動画講座・コラム記事に加え、法人向けのDX内製化研修・コンサルティングを提供しています。',
     '',

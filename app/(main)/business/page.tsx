@@ -84,7 +84,7 @@ const jsonLd = {
     {
       '@type': 'Service',
       name: '法人向け Power Apps・Power Platform 研修／カリキュラム制作',
-      provider: { '@type': 'Organization', name: 'イースト株式会社 AI・Powerplatformスクール' },
+      provider: { '@type': 'Organization', name: 'イースト株式会社 AI・Power Platformスクール' },
       areaServed: 'JP',
       description:
         '企業向けの個別 Power Apps 研修と、自社業務に合わせたオリジナルカリキュラム制作。研修・制作とも 20,000円／時間〜。',

@@ -4,7 +4,7 @@
 
 ## このプロジェクトについて
 
-イースト株式会社が運営する動画学習プラットフォーム「**AI・Powerplatformスクール**」（旧名称「市民開発スクール」）。Power Platform（PowerApps / Power Automate / Power BI）と生成AI（Copilot等）の活用を、動画・コラム記事・法人向け研修で学べるサイト。
+イースト株式会社が運営する動画学習プラットフォーム「**AI・Power Platformスクール**」（旧名称「市民開発スクール」）。Power Platform（PowerApps / Power Automate / Power BI）と生成AI（Copilot等）の活用を、動画・コラム記事・法人向け研修で学べるサイト。
 
 **サイトの目的の優先順位**：動画コンテンツ自体の販売ではなく、**動画・コラムを入口にした法人向け研修（コンサルティング）の受注**が最優先。この前提を忘れると、機能の優先順位を誤る（例：動画の会員限定課金より、法人向けリード獲得の方が重要）。
 
@@ -43,7 +43,11 @@
 
 ## ブランド表記
 
-**「AI・Powerplatformスクール」で統一**（旧名称「市民開発スクール」は2026年7月にリブランドし、全ページから削除済み）。新しいページ・コピーを書く際にこの旧名称を使わないこと。運営会社名は「イースト株式会社」（実データは[app/(main)/company/page.tsx](<app/(main)/company/page.tsx>)参照、出典: https://www.est.co.jp/company/overview/ ）。
+**「AI・Power Platformスクール」で統一**（「Power」と「Platform」の間に半角スペース。Microsoftの製品名と同じ表記）。
+- 旧表記「AI・Powerplatformスクール」（スペースなし）は2026年12月、イースト社（和田さん）の依頼で全面的に改めた。サイト名に限らず「Powerplatform」「PowerPlatform」と書かないこと（`scripts/lib/blog-lint.mjs`も例外なく検出する）
+- 旧名称「市民開発スクール」は2026年7月にリブランドし、全ページから削除済み。新しいページ・コピーを書く際に使わないこと
+
+運営会社名は「イースト株式会社」（実データは[app/(main)/company/page.tsx](<app/(main)/company/page.tsx>)参照、出典: https://www.est.co.jp/company/overview/ ）。
 
 ## 作業の進め方（この案件特有のルール）
 

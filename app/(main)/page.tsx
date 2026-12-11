@@ -15,12 +15,12 @@ import BlogCarousel from '@/components/home/BlogCarousel'
 import VideoGallery, { type VideoItem } from '@/components/home/VideoGallery'
 
 export const metadata: Metadata = {
-  title: { absolute: 'AI・Powerplatformスクール | イースト株式会社 DX推進動画学習' },
+  title: { absolute: 'AI・Power Platformスクール | イースト株式会社 DX推進動画学習' },
   description:
     'Copilot・AIエージェント・Power Apps・Power Automate・Power BIの利活用や操作を、記事・動画セミナーなどで学べるスクール。無料コースから今日、業務改善の第一歩を。',
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'AI・Powerplatformスクール | イースト株式会社 DX推進動画学習',
+    title: 'AI・Power Platformスクール | イースト株式会社 DX推進動画学習',
     description:
       'Copilot・AIエージェント・Power Apps・Power Automate・Power BIの利活用や操作を、記事・動画セミナーなどで学べるスクール。',
     url: '/',

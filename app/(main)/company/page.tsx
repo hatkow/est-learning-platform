@@ -8,7 +8,7 @@ import PageHero from '@/components/layout/PageHero'
 export const metadata: Metadata = {
   title: '運営会社',
   description:
-    'AI・Powerplatformスクールを運営するイースト株式会社の会社概要です。事業内容・所在地などをご案内します。',
+    'AI・Power Platformスクールを運営するイースト株式会社の会社概要です。事業内容・所在地などをご案内します。',
   alternates: { canonical: '/company' },
 }
 
@@ -38,7 +38,7 @@ const info: [string, React.ReactNode][] = [
     <>
       システム開発、教育支援サービス、デザインサービス、PDF関連ソリューション、フォント製品など。
       Microsoft Power Platform（Power Apps / Power Automate / Power BI）の導入・開発支援、
-      内製化支援、動画学習サービス「AI・Powerplatformスクール」の運営
+      内製化支援、動画学習サービス「AI・Power Platformスクール」の運営
     </>,
   ],
   ['お問い合わせ', <Link href="/contact" className="font-bold text-est-600 hover:underline">お問い合わせフォーム</Link>],
@@ -56,7 +56,7 @@ const businesses = [
 export default function CompanyPage() {
   return (
     <>
-      <PageHero eyebrow="COMPANY" title="運営会社" description="AI・Powerplatformスクールを運営する会社の概要です。" />
+      <PageHero eyebrow="COMPANY" title="運営会社" description="AI・Power Platformスクールを運営する会社の概要です。" />
 
       <div className="container-x py-12">
         <div className="mx-auto max-w-3xl">

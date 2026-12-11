@@ -42,12 +42,12 @@ async function saveLocally(message: ContactMailInput & { receivedAt: string }) {
 export function inquiryConfirmation(email: string, name: string, siteUrl: string) {
   return {
     confirmTo: email,
-    confirmSubject: 'AI・Powerplatformスクール お問い合わせを受け付けました',
+    confirmSubject: 'AI・Power Platformスクール お問い合わせを受け付けました',
     confirmBody:
       [
         `${name} 様`,
         '',
-        'このたびは「AI・Powerplatformスクール」にお問い合わせいただき、誠にありがとうございます。',
+        'このたびは「AI・Power Platformスクール」にお問い合わせいただき、誠にありがとうございます。',
         'お問い合わせを受け付けました。内容を確認のうえ、担当者よりご連絡いたします。',
         '',
         '▼ サイトトップ',
@@ -57,7 +57,7 @@ export function inquiryConfirmation(email: string, name: string, siteUrl: string
         'このメールにお心当たりがない場合は、お手数ですが破棄してください。',
         '',
         '――――――――――――',
-        'AI・Powerplatformスクール',
+        'AI・Power Platformスクール',
         'イースト株式会社',
       ].join('\n'),
   }
