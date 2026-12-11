@@ -46,6 +46,7 @@
 **「AI・Power Platformスクール」で統一**（「Power」と「Platform」の間に半角スペース。Microsoftの製品名と同じ表記）。
 - 旧表記「AI・Powerplatformスクール」（スペースなし）は2026年12月、イースト社（和田さん）の依頼で全面的に改めた。サイト名に限らず「Powerplatform」「PowerPlatform」と書かないこと（`scripts/lib/blog-lint.mjs`も例外なく検出する）
 - 旧名称「市民開発スクール」は2026年7月にリブランドし、全ページから削除済み。新しいページ・コピーを書く際に使わないこと
+- コピーライト表記は「© 2026 EAST Co., Ltd. All rights reserved.」（「East」ではなく「EAST」。括弧書きの「（イースト株式会社）」は付けない。2026年12月にイースト社の依頼で変更）
 
 運営会社名は「イースト株式会社」（実データは[app/(main)/company/page.tsx](<app/(main)/company/page.tsx>)参照、出典: https://www.est.co.jp/company/overview/ ）。
 

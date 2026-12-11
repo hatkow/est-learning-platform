@@ -53,7 +53,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-slate-200 py-5">
         <p className="container-x text-center text-xs text-slate-500">
-          © 2026 East Co., Ltd. (イースト株式会社) All rights reserved.
+          © 2026 EAST Co., Ltd. All rights reserved.
         </p>
       </div>
     </footer>

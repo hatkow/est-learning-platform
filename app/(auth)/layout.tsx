@@ -32,7 +32,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
             <li>✓ 実務に直結するオリジナル教材</li>
           </ul>
         </div>
-        <p className="relative text-xs text-est-100">© 2026 East Co., Ltd.</p>
+        <p className="relative text-xs text-est-100">© 2026 EAST Co., Ltd.</p>
       </div>
 
       {/* Form panel */}
