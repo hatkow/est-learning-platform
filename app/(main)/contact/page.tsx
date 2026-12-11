@@ -1,12 +1,17 @@
 'use client'
 
 import Link from 'next/link'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { CheckCircle2, Clock, Mail, Send } from 'lucide-react'
 import PageHero from '@/components/layout/PageHero'
 import InquirySourceFields from '@/components/contact/InquirySourceFields'
 
 const topics = ['コース内容について', '料金・お支払いについて', '法人・団体での導入', 'AI・データガバナンスについて', '不具合の報告', 'その他']
+
+// LP などから `/contact?topic=ai-governance` で開いたとき、種別を選んだ状態にする
+const topicFromQuery: Record<string, string> = {
+  'ai-governance': 'AI・データガバナンスについて',
+}
 
 export default function ContactPage() {
   const [form, setForm] = useState({
@@ -23,6 +28,11 @@ export default function ContactPage() {
   const [done, setDone] = useState(false)
 
   const update = (k: keyof typeof form, v: string | boolean) => setForm((f) => ({ ...f, [k]: v }))
+
+  useEffect(() => {
+    const topic = topicFromQuery[new URLSearchParams(window.location.search).get('topic') ?? '']
+    if (topic) setForm((f) => ({ ...f, topic }))
+  }, [])
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault()
