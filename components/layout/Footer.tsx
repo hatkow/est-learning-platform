@@ -44,7 +44,8 @@ export default function Footer() {
         <div>
           <h4 className="mb-3 text-sm font-bold text-slate-900">会社情報</h4>
           <ul className="space-y-2 text-sm text-slate-600">
-            <li><Link href="/company" className="hover:text-est-700">運営会社</Link></li>
+            {/* 会社概要はサイト内に持たず、イースト株式会社の公式ページへ（2026-12 イースト社の依頼） */}
+            <li><a href="https://www.est.co.jp/company/overview/" target="_blank" rel="noopener noreferrer" className="hover:text-est-700">運営会社</a></li>
             <li><Link href="/terms" className="hover:text-est-700">利用規約</Link></li>
             <li><Link href="/privacy" className="hover:text-est-700">プライバシーポリシー</Link></li>
             <li><Link href="/contact" className="hover:text-est-700">お問い合わせ</Link></li>
