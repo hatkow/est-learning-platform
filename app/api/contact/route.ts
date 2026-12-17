@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import { sendContactMail, inquiryConfirmation } from '@/lib/contactMail'
 import { siteUrl } from '@/lib/site'
 import { formatInquirySource } from '@/lib/inquirySource'
+import { formatGovernanceFields } from '@/lib/governanceInquiry'
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
@@ -25,6 +26,7 @@ export async function POST(req: Request) {
         'お名前': name,
         'メールアドレス': email,
         'お問い合わせ種別': topic,
+        ...formatGovernanceFields(topic, body),
         'お問い合わせ内容': message,
         '何でお知りになったか': source.source,
         '何でお知りになったか（詳細）': source.detail,

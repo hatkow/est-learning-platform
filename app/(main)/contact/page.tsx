@@ -5,12 +5,13 @@ import { useEffect, useState } from 'react'
 import { CheckCircle2, Clock, Mail, Send } from 'lucide-react'
 import PageHero from '@/components/layout/PageHero'
 import InquirySourceFields from '@/components/contact/InquirySourceFields'
+import { GOVERNANCE_TOPIC, governanceCopilotStatus, governanceLicenses, governanceUserCounts } from '@/lib/governanceInquiry'
 
-const topics = ['コース内容について', '料金・お支払いについて', '法人・団体での導入', 'AI・データガバナンスについて', '不具合の報告', 'その他']
+const topics = ['コース内容について', '料金・お支払いについて', '法人・団体での導入', GOVERNANCE_TOPIC, '不具合の報告', 'その他']
 
 // LP などから `/contact?topic=ai-governance` で開いたとき、種別を選んだ状態にする
 const topicFromQuery: Record<string, string> = {
-  'ai-governance': 'AI・データガバナンスについて',
+  'ai-governance': GOVERNANCE_TOPIC,
 }
 
 export default function ContactPage() {
@@ -21,6 +22,9 @@ export default function ContactPage() {
     message: '',
     source: '',
     sourceDetail: '',
+    govLicense: '',
+    govUsers: '',
+    govCopilot: '',
     agree: false,
   })
   const [error, setError] = useState('')
@@ -116,6 +120,28 @@ export default function ContactPage() {
                 {topics.map((t) => <option key={t} value={t}>{t}</option>)}
               </select>
             </label>
+
+            {form.topic === GOVERNANCE_TOPIC && (
+              // ライセンス構成で提案内容が変わるため、分かる範囲で（任意）
+              <fieldset className="rounded-xl border border-slate-200 bg-slate-50 p-5">
+                <legend className="px-1 text-sm font-bold text-slate-700">差し支えなければ、現在の環境を教えてください（任意）</legend>
+                <div className="grid gap-4 sm:grid-cols-3">
+                  {([
+                    ['govLicense', 'ご利用中のライセンス', governanceLicenses],
+                    ['govUsers', 'ユーザー数', governanceUserCounts],
+                    ['govCopilot', 'Copilotの導入状況', governanceCopilotStatus],
+                  ] as const).map(([key, label, options]) => (
+                    <label key={key} className="block">
+                      <span className="mb-1.5 block text-xs font-bold text-slate-600">{label}</span>
+                      <select value={form[key]} onChange={(e) => update(key, e.target.value)} className="input">
+                        <option value="">選択してください</option>
+                        {options.map((o) => <option key={o} value={o}>{o}</option>)}
+                      </select>
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+            )}
 
             <label className="block">
               <span className="mb-1.5 block text-sm font-bold text-slate-700">お問い合わせ内容 <span className="text-red-500">*</span></span>
