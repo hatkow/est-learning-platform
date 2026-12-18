@@ -8,7 +8,7 @@
 export const GOVERNANCE_TOPIC = 'AI・データガバナンスについて'
 
 export const governanceLicenses = [
-  'Microsoft 365 E5（またはE5 Compliance）',
+  'Microsoft 365 E5（またはMicrosoft Purview スイート）',
   'Microsoft 365 E3',
   'Microsoft 365 Business Premium',
   'その他・わからない',

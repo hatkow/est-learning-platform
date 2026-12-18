@@ -25,6 +25,7 @@ export async function GET() {
     `- [コース一覧](${siteUrl}/courses): Power Apps / Power Automate / Power BI / 生成AI の動画講座`,
     `- [コラム](${siteUrl}/blog): 生成AI活用・DX内製化に関する解説記事`,
     `- [法人向け研修](${siteUrl}/business): 企業向けのDX内製化研修・コンサルティング`,
+    `- [AI・データガバナンス設計支援](${siteUrl}/ai-governance): Microsoft 365 Copilot・Purviewを軸にしたAIガバナンスの設計・運用支援（無料相談・簡易診断あり）`,
     '- [会社概要](https://www.est.co.jp/company/overview/): 運営会社イースト株式会社の会社情報（公式サイト）',
     `- [お問い合わせ](${siteUrl}/contact)`,
     '',
