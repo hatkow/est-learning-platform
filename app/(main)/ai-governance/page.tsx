@@ -39,7 +39,7 @@ import { siteUrl } from '@/lib/site'
 //
 // 2026-12-18 公開（イースト株式会社の修正指示を反映し、noindexを解除）。
 // - 実績の数字（支援社数・資格保有者数）は載せない方針。事例は実在の企業ではなく「モデルケース」として書いている
-// - 社員数は最新の人数を先方に確認中のため、いったん外している（会社概要ページは「120名（2025年5月現在）」のまま）
+// - 社員数はイースト株式会社の指定（117名・2026年11月1日現在）。公式の会社概要ページの記載とは時点が異なる
 // - AI問い合わせbotはイースト株式会社で作成済み。埋め込み方法を確認中で、まだ置いていない
 // - 関連コラムの記事末尾には GovernanceBanner でこのLPへの導線を出している
 
@@ -162,6 +162,7 @@ const reasons = [
 // パートナー認定・認証はイースト株式会社の指示（2026-12-18）
 const companyFacts: { icon: typeof Building2; label: string; value: string; sub?: string }[] = [
   { icon: Building2, label: '設立', value: '1985年' },
+  { icon: Users, label: '社員数', value: '117名', sub: '2026年11月1日現在' },
   { icon: Handshake, label: '主要株主', value: '日本マイクロソフト株式会社', sub: 'ほか、役員・社員持株会など' },
   { icon: BadgeCheck, label: 'パートナー認定', value: 'Microsoft\nソリューションパートナー', sub: 'Data & AI\nDigital & App Innovation（Azure）\nInfrastructure' },
   { icon: Award, label: '認証', value: 'プライバシーマーク\nISMS（ISO/IEC 27001）' },
@@ -663,9 +664,9 @@ export default function AiGovernancePage() {
       <section className="bg-white">
         <div className="container-x py-20 md:py-[104px]">
           <SectionLabel en="ABOUT US" title="支援体制・実績" />
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-            {companyFacts.map((f) => (
-              <div key={f.label} className="rounded-2xl bg-[#f5f8fc] px-6 py-7 text-center">
+          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
+            {companyFacts.map((f, i) => (
+              <div key={f.label} className={`rounded-2xl bg-[#f5f8fc] px-6 py-7 text-center ${i < 3 ? 'lg:col-span-2' : 'lg:col-span-3'} ${i === companyFacts.length - 1 ? 'sm:max-lg:col-span-2' : ''}`}>
                 <f.icon size={28} className="mx-auto text-est-600" aria-hidden="true" />
                 <p className="mt-3 text-sm font-bold text-slate-500">{f.label}</p>
                 <p className="mt-1 whitespace-pre-line text-lg font-black leading-snug">{f.value}</p>
