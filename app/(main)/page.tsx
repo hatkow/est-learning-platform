@@ -130,6 +130,9 @@ export default async function HomePage() {
               <Link href="/business/contact" className="btn btn-lg border border-white/60 text-white hover:bg-white/10">
                 無料で相談する
               </Link>
+              <Link href="/ai-governance" className="btn btn-lg border border-white/60 text-white hover:bg-white/10">
+                AI・データガバナンス設計支援 <ArrowRight size={18} />
+              </Link>
             </div>
             <p className="mt-5 text-sm text-est-100">AI活用、内製化支援・研修・カリキュラム制作とも <strong className="text-white">20,000円／時間〜</strong></p>
           </div>

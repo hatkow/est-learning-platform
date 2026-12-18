@@ -6,6 +6,7 @@ import {
   Headset, Layers, PencilRuler, Users, Sparkles, MessageSquareQuote,
 } from 'lucide-react'
 import { siteUrl } from '@/lib/site'
+import GovernanceBanner from '@/components/business/GovernanceBanner'
 
 export const metadata: Metadata = {
   title: '法人向け研修｜Power Apps・Power Platform のカスタム研修',
@@ -210,6 +211,10 @@ export default function BusinessPage() {
                 </div>
               </div>
             ))}
+          </div>
+          {/* AI・データガバナンス設計支援LPへの導線（2026-12 イースト社の了承） */}
+          <div className="mt-10">
+            <GovernanceBanner />
           </div>
         </div>
       </section>

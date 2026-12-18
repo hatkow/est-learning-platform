@@ -24,6 +24,7 @@ export default function Footer() {
             <li><Link href="/courses" className="hover:text-est-700">コース一覧</Link></li>
             <li><Link href="/blog" className="hover:text-est-700">コラム</Link></li>
             <li><Link href="/business" className="font-bold text-est-700 hover:underline">法人向け研修</Link></li>
+            <li><Link href="/ai-governance" className="hover:text-est-700">AI・データガバナンス設計支援</Link></li>
             <li><Link href="/courses?cat=copilot" className="hover:text-est-700">Copilot</Link></li>
             <li><Link href="/courses?cat=copilot-cowork" className="hover:text-est-700">Copilot Cowork</Link></li>
             <li><Link href="/courses?cat=copilot-agent" className="hover:text-est-700">Copilotエージェント</Link></li>
