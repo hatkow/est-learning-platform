@@ -7,6 +7,7 @@ export const GOVERNANCE_COLUMN_SLUGS = [
   'what-is-shadow-ai',
   'microsoft-purview-introduction',
   'information-leakage-control-defense',
+  'ai-governance-getting-started',
 ]
 
 export default function GovernanceBanner() {
