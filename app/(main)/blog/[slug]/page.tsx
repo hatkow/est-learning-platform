@@ -10,6 +10,7 @@ import { getAuthorProfile } from '@/lib/authors'
 import { siteUrl } from '@/lib/site'
 import BlogCard from '@/components/blog/BlogCard'
 import BusinessBanner from '@/components/business/BusinessBanner'
+import GovernanceBanner, { GOVERNANCE_COLUMN_SLUGS } from '@/components/business/GovernanceBanner'
 
 // 全記事を静的生成（SSG）
 export async function generateStaticParams() {
@@ -206,9 +207,9 @@ export default async function BlogPostPage({ params }: { params: { slug: string 
             </div>
           )}
 
-          {/* 法人向け誘導 */}
+          {/* 法人向け誘導（AI・データガバナンスの記事は設計支援LPへ） */}
           <div className="mt-10">
-            <BusinessBanner />
+            {GOVERNANCE_COLUMN_SLUGS.includes(post.slug) ? <GovernanceBanner /> : <BusinessBanner />}
           </div>
 
           <div className="mt-8">
